@@ -21,6 +21,14 @@ If you already have an understanding of how everything works, you can proceed to
 ***
 
 ## Documentation
+Documentation is organized by folder, then by type. 
+
+Members and functions, their descriptions, as well as descriptions of the parent type, are viewable in their respective pages.
+
+### /Commands
+* SummonCommand
+* GiveCommand
+
 ### /Core
 * ComponentSerializer
 * GlobalType
@@ -29,6 +37,8 @@ If you already have an understanding of how everything works, you can proceed to
 * NPCGlobal
 * Prefab
 * PrefabManager
+* TemplateItem
+* TemplateNPC
 * TileComponent
 
 ### /Extensions
@@ -39,6 +49,8 @@ If you already have an understanding of how everything works, you can proceed to
 ### /Helpers
 * ResourceHelpers
 
+Some documentation (such as the Utils folder) is excluded so as to not crowd the documentation with unnecessary information.
+
 ## Tutorial
 * 1.0: Before You Begin
 * 1.1: A Brief Overview
@@ -47,7 +59,7 @@ If you already have an understanding of how everything works, you can proceed to
 * 1.4: Your First Tile
 * 1.5: Your First Component
 * 1.6: Prefabs
-* 2.1: Custom Entities
+* 2.1: Custom Entity Support
 * 2.2: Modifying Vanilla
 * 2.3: Cross-Mod Content
 * 2.4: Recipes
